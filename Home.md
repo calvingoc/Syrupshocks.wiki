@@ -2,4 +2,4 @@ Rotation:
 Calvin,
 Carl
 
-[Diary Entries](Diary Table of Contents)
+[Diary Entries](https://github.com/calvingoc/Syrupshocks/wiki/Diary-Table-of-Contents)
