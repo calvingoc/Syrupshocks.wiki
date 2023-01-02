@@ -95,15 +95,16 @@ Well fuck, I thought all my groveling and bragging in my official report would g
 
 On a brighter note my quarters have been completed. I am surrounded in hot sand and my joints haven't felt this good since I was 40. All my furniture is surprisingly well crafted wood so I don't have to even touch a rock. It might be time to see how sturdy this bed is, some of the new migrants caught my eye. Will have to throw them in the river first, there was more gunk then skin on most of them.
 
-### 1st Limestone Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+### 1st of Limestone, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
 
 It took until Autumn but the fishing shack has finally been completed. Turns out the migrant dwarves drank less and worked more than the lot I brought with me. Maybe getting them all addicted to the juice wasn't as great of a plan as I had thought it was. With the shack being completed and butchering a few of the animals I had forgotten we brought with us we are set for food and drink through the year. I'm getting a lot of complaints about the lack of cups to drink out of and have to admit I'm getting sick of drinking from the barrel myself. We will have to dig for metal to forge cups as wood is a scarce resource here and I'll die before drinking from stone. We have struck coal already but will need to push deeper for metals and if we are lucky some magma to power our craftworks. Time to make my second report, I hope this time they send me goods and not people.
 
 
 ***
 
-_**1st Limestone Year 100 Official Report from Shocksyrups by Expedition Leader Ralbuem**_
- 
+_**1st of Limestone, Year 100 Official Report from Shocksyrups by Expedition Leader Ralbuem**_
+
+
 Glory to "The Barricaded Palace" and it's Lord King Fath! I Ralbuem of Shocksyrups am proud to announce the completion of our fishing fortress that will secure food lines for our kingdom for years to come! We will send back our finest fish for the King  with this Autumn's traders and will include a small portion of our Legendary Shocksyrups as the barrels we have made for our king continue to ferment to perfection. We hope this sample will please King Fath as he awaits his feasts.
 
 ![Finished Fishing Fortress](https://user-images.githubusercontent.com/24964401/210278544-8977d7cb-3cf5-425a-9362-05741b94d9a5.png)
@@ -113,8 +114,9 @@ Figure 1. The completed Fish Fortress, home to the finest fisherdwarves in all o
 ![Autumn Wellness](https://user-images.githubusercontent.com/24964401/210278568-a46d80cc-35ee-423f-8c34-0678703cb385.png)
 
 Figure 2. Wellness report of inhabitants.
- 
+
 For the glory of Tholtigkosoth! Long Live the King!
+
 E.L. Ralbuem.
  
 
@@ -122,21 +124,21 @@ E.L. Ralbuem.
 
 I expect this report will win me a gift that will delivered along with the traders that are sent in Autumn.
 
-### 19th Limestone Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+### 19th of Limestone, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
 
 The traders have arrived and instead of the gift I was expecting from the Capital they handed me a report informing me I was on probation! Probation as an expedition leader? What the hell is this?! The letter they carried shares that someone here sent a conflicting report of the outpost's condition and I am accused of doctoring the wellness report. On top of all this, the idiots who butchered the animals never delivered the meat to the kitchens so now we have miasma floating through our main stairs as all that good meat rots and our food stores are looking slim heading into winter. I thought this was going to be a retirement of peace and comfort but here I am fighting for my life. I will have to make a second farm for food crops in addition to our plump helmet drink farm. I hope all those mussels we have in the fishing shack can last us through the winter. It certainly doesn't look good that I am asking the traders to bring food for next year after boasting about how we were going to be exporting fish to all of the land a few weeks ago in my
 report. But I must keep the locals happy first so I'm not thrown to the Fishengrunk before the King can decide what to do with me. I bet this was all caused by that damn Ablel, I should have shoved him into the river when I had a chance!
  
-### 1st of Moonstone Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
- 
+### 1st of Moonstone, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+
 Fuck, my final official report of the year is due and I'm barely managing to keep this place in order.  The fishing shack is done but since all we seem to fish are mussels the shack is overflowing with empty mussel shells and none of the 17 dwarves here feel like bringing them to the dump. I had been getting complaints about drinking straight from the river when the dwarves are trying to sober up, god knows why they want to, but most of them are still scared of the water from all of Olin's screaming. I thought adding water ways and wells would solve that issue and also drown Ablel in the process. The crafty bastard somehow managed to outrun the water after digging into the river bed from below but now we have a new problem. None of these turtle brains know how to make a rock block so where we had cut out for wells are just open pits with inescapable water below. I suspect they have a stock pile of bricks somewhere that will show up after they have me ousted. Well I'll try to give enough of a report to the Capital that they won't send a replacement and remove any chance of me working things out here.
 
 
 ***
  
+_**1st of Moonstone, Year 100 Official Report from Shocksyrups by Expedition Leader Ralbuem**_
 
-_**1st Moonstone Year 100 Official Report from Shocksyrups by Expedition Leader Ralbuem**_
- 
+
 Shocksyrups honors King Mebzuthninur of Tholtigkosoth!  Please forgive the request of food with this years merchants, this warm weather led to an outbreak of a new disease in the butchered meat. Luckily with my leadership and rationing we will in fact make it through the winter and with this new knowledge avoid future issues. The rotten meat however did not affect the bones of the butchered animals and our craftdwarves have made many bone crowns and figurines that would not look out of place in the King's court! New orders have been made for tunnels that will give Shocksyrups quick and easy access to all the near by resources as well as provide useful mobility in cases of a siege. These works also include a masterfully designed system of water channels to allow residents fresh river water right from the comfort of the fortress.
 
 ![Very impressive tunnel plans, wow!](https://user-images.githubusercontent.com/24964401/210278813-f1d1e7d4-0ea0-4957-a5cf-3ff57ae556bb.png)
@@ -152,8 +154,8 @@ Figure 2. The underwater aqueduct that brings water to our subjects.
 Figure 3. Our wellness report
  
 For the glory of Tholtigkosoth! Long Live the King!
-E.L. Ralbuem.
 
+E.L. Ralbuem.
 
 
 ***
@@ -161,20 +163,20 @@ E.L. Ralbuem.
 Ah fuck I've spent so much time not getting thrown into the river I hadn't done enough to send a convincing letter to the capital. I would just make up more accomplishments but I know now a second letter will be sent that won't pain the rosy picture I'm trying to paint. Anymore differences between the reports will have me hauled back to the mountain and hung for treason. If I wasn't such a lousy shot I would just camp out and shoot down every bird I see to ensure only my letter gets delivered but that "my men" wouldn't take kindly to me wasting bolts on something like that. Have to finish these wells
 to keep me dry, ironic as that is. 
  
-### 22nd of Moonstone Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
- 
+### 22nd of Moonstone, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+
 Even the weather is trying to get me killed. It has rained non-stop the entire month and is bringing down the already low moral. I plan to announce making private rooms for everyone but I think that will make them resent me for not doing it earlier. Maybe if I add them to the escape tunnel where we found all that metal they will be so excited by the quality of the rooms they will forgive the delay in providing them. We still have a serious issue with garbage piling up, everyone here thinks they are too important to bring garbage to the dump! It is becoming a larger and larger issue but I refuse to stoop to that level. I already went to the stoneworker shot and made the damn blocks for the wells myself. I think that just made them more upset they had to find a new reason to dispose of me than they were happy having the wells, the sods.
  
-### 27th of Opal Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
- 
+### 27th of Opal, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+
 The shell problem might be solved. Turns out you can craft them into some pretty convincing goods that look like they are valuable. I hope we can ship them off to the capital at a massive profit, it would do wonders to local moral and confidence in me from the King. As a special gift to steering us through these hard times, my men presented me with a shell crown. It is not the finest quality of the ones we have made but they say it represents the hard work I have put in these last few months. I might be about to right this ship.
- 
-### 18th of Obsidian Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
- 
+
+### 18th of Obsidian, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+
 What a damned fool I have been to ever accept the mussel shell crown. I was thinking we had turned a corner but couldn't help but notice all the dwarves still giving me dirty looks when they though I couldn't see them. Turns out the crown was not a symbol of faith or redemption but just a joke as they saw me as no more than a garbage mussel shell. To make matters worse I'm sure I saw a messenger pigeon arrive today but I got no message. I think the King has sent down an order to appoint a new leader. I'm going to have to hide the key to my secret supply of booze. Maybe I'll just lock myself in there.
  
-### 28th of Obsidian Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
- 
+### 28th of Obsidian, Year 100 Entry of Thob "Beazus" Ralbuem, Expedition Leader
+
 This is likely my final log on the final day of this miserable year. I've locked myself in my rum closet and I don't plan on coming out again. I only wish I had killed Ablel as he is the only person other than me who knows this place has been dug out. I hope the fool forgot but I think he has been plotting for my demise since I boxed his ears for wasting all our time back in the first few months. No dwarves died on my watch and there is enough food and drink for the rest of them outside my hidden supply that I hope they just forget about me and think I ran away. I plan on smoothing the one rock surface in this room and engraving it with my life story. Sadly I think this single block will hold all of my accomplishments.
 
 ![Locked away](https://user-images.githubusercontent.com/24964401/210279112-f746e505-c013-46ac-a2b6-259d57c97225.png)
