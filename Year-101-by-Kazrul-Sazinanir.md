@@ -17,6 +17,7 @@ Well enough assessing, time to get to work.
 ***
 
 _**1st of Granite, Year 101. Official Report of Shocksyrups by Expedition Leader Kazrul Sazirnanir**_
+
 I’ve arrived to a dire state, but nothing we weren’t aware of. Those traders were right about things here. I’ve left Beazus involved in the management of the fort for continuity. 
 
 I’ve ordered proper defenses built. Draw bridges are being constructed at all three fort entrances. Should make the fort invulnerable if those goblin bastards try something. I’ve ordered the construction of two bedroom layers in anticipation of future migrant waves. It should be enough to handle any migrant waves that the high king deems fit to send us over the next year. 
@@ -75,6 +76,7 @@ I’ve paused the shell industry to deal with the emergency. Reenabled fishing a
 
 
 _**6th of Hematite, Year 101. Official Report of Shocksyrups by Expedition Leader Kazrul Sazirnanir**_
+
 My liege. Things here are not as easy to rectify as I had anticipated. Perhaps we were too hasty to blame things on the greed and laziness of Beazus. Please send more migrants to help right this fortress, lest we all starve. Apologies for the shortness of this dispatch, there really is much to do around here.
 
 
@@ -137,6 +139,7 @@ No migrants, although the continued slights of the mountainhome are expected. An
 ***
 
 _**17th of Limestone, Year 101. Official Report of Shocksyrups by Expedition Leader Kazrul Sazirnanir**_
+
 Praise be the glorious leader of Tholtigkosoth. With this caravan you have secured the future of Shocksyrups. We have enough food to get through the winter. Construction has begun in earnest, transforming our humble outpost into an industrial force to be reckoned with. I am also glad to report that I have uncovered the last of former expedition leader Beazus’s standing orders influencing the colony. It is truly the dawn of a new era.
 
 I hope you find the craftsdwarfship of the goods we’re sending back along with the caravan sufficient. Our shell crafts are truly unparalleled. 
@@ -216,6 +219,7 @@ I’ve also set up a proper barracks for any military that gets started down her
 ***
 
 _**1st of Granite, Year 102. Official Report of Shocksyrups by Expedition Leader Kazrul Sazirnanir**_
+
 I beg of you to reconsider this! This fort can be profitable, I know it. We should be a jewel in the high king’s beard, and I can make that happen! I’ve spent the last year getting to know these dwarves, and I feel that things are finally going our way. Our way! Not my way, this isn’t some plot to make a spa fortress. I just wanted the dwarves here to be happy. A happy dwarf is a productive dwarf. And a productive dwarf contributes to their hold. And a hold with lots of contributions makes the mountainhome rich! If you get rid of me you’re hurting yourself really. I’ll be fine. I don’t need this. You do our people a great disservice. 
 
 
