@@ -1,4 +1,7 @@
-Rotation:
+## Rules
+Each player plays 1 in game year. At the end of the year upload a zip of the fort's save file, upload your diary entries and pass control to the next player.
+
+#Rotation:
 Calvin,
 Carl
 
