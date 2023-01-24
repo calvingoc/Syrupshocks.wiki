@@ -3,9 +3,10 @@ Each player plays 1 in game year. At the end of the year upload a zip of the for
 
 # Rotation:
 Calvin,
-Carl
+Carl,
+Nick
 
-## Active Player: None
+## Active Player: Nick
 
 # Diary Entries
 1. [Year 100 by Thob "Beazus" Ralbuem](https://github.com/calvingoc/Syrupshocks/wiki/Year-100-by-Thob-%22Beazus%22-Ralbuem)
