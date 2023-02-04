@@ -11,4 +11,4 @@ Nick
 # Diary Entries
 1. [Year 100 by Thob "Beazus" Ralbuem](https://github.com/calvingoc/Syrupshocks/wiki/Year-100-by-Thob-%22Beazus%22-Ralbuem)
 1. [Year 101 by Kazrul Sazinanir](https://github.com/calvingoc/Syrupshocks/wiki/Year-101-by-Kazrul-Sazinanir)
-1. [Year 102](https://github.com/calvingoc/Syrupshocks/wiki/Year-102)
+1. [Year 102](https://github.com/calvingoc/Syrupshocks/wiki/Year-102-by-Vucar-the-Beefsmith)
