@@ -33,3 +33,7 @@ The man's ass just won't quit. Sometimes I dream of those subtle gyrations...
 ![Year 102_Granite_6](https://user-images.githubusercontent.com/53273065/216749340-fc3483d8-1f19-47e8-b8b9-a857146e55be.png)
 
 In the meantime I'm just gonna sit here and brew something. We got, let's see... barly, pea pods, and blueberries. That's gonna make for one shit drink but I need alcohol to get through the day so cheers, bottoms up. 
+
+### 1st of Granite, Year 102. Entry of ???
+T̷̹͓̀̅ĥ̸̻̩̯̲e̷͚̬͊͂͝ ̷͕̑͝d̵̛͓͚̜͐ȅ̴͔͒p̵̺̭͈̜̊ţ̴̀̽͌̋ḫ̷͙͐͆̀͆s̴̝̟̯͂͊̈́.̴̣͕͊̌́.̵̺̝͉̒̏̄.̵̧͚͊̄̕͝ ̴̮͇̎̓͘a̴͈̳̪͍̔̒ŕ̸̻̙͔́ĕ̶̯͂̕ ̵̛͙̤̙̯͂̽͒c̴̦̆ä̴̬̙͖́l̴̖͌͗l̷̗͊̈́i̷̹̮̻͋̓n̵̡͗g̵̺̳͍͍̃̓̾̐.̶̮̠̲̈́.̶̫̓̑͐̈́.̸̼͂
+
