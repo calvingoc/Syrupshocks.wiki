@@ -41,3 +41,25 @@ T̷̹͓̀̅ĥ̸̻̩̯̲e̷͚̬͊͂͝ ̷͕̑͝d̵̛͓͚̜͐ȅ̴͔͒p̵̺̭͈̊�
 ![image](https://user-images.githubusercontent.com/53273065/225194749-adb4c7a1-4bc6-4d0e-9c8b-cff972766e1e.png)
 
 The highlight of my week was sleeping in a bed. Jeeesus Christ. 
+
+### 9th of Granite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+![image](https://user-images.githubusercontent.com/53273065/225195281-95e9cf7e-1a30-49b1-8fc0-04efc0f4105d.png)
+
+I'm like Trent Reznor; I feel nothing at all. Scream? Yell? It's just rock after rock after rock in here. All rock and no play and all that. Thank the gods for a stiff drink. Turns out the pea pods give it a pleasant earthy note. Who knew?
+
+Oh, there was some talk about a thief in the fortress. Not my circus, not my monkeys. 
+
+### 1st of Slate, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+I was called to a meeting with 'Kazrul' Sazirnanir, the expedition leader. Or is he "Nil Bridgerhymed"? I don't understand dwarf names and I've been a dwarf for over 70 years! Anyways he asked me to report on my past month. So I told him. I cut some raw fish, and then immediately went to cut gems. Small miracle I didn't hurt myself with hands full of fish guts. Then I carried a bunch of crap upstairs. Can I be honest? I was 100% slacking, just lollygagging in the corridors. I think that was what Kazrul wanted to talk about. 
+
+"You gotta pull yer weight around here Vucar... I know times are tough but we need yer heart in things, eh?". 
+
+I didn't appreciate that. I may have... lashed out. It was whatever.
+
+![image](https://user-images.githubusercontent.com/53273065/225198502-8aa2e17a-df24-48f1-abb6-07b11d2d8b85.png)
+
+![image](https://user-images.githubusercontent.com/53273065/225198668-e0cb4660-ed1e-4b41-921c-00128bcbf93a.png)
+
+
+
