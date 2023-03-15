@@ -39,4 +39,5 @@ T̷̹͓̀̅ĥ̸̻̩̯̲e̷͚̬͊͂͝ ̷͕̑͝d̵̛͓͚̜͐ȅ̴͔͒p̵̺̭͈̊�
 
 ### 6th of Granite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
 ![image](https://user-images.githubusercontent.com/53273065/225194749-adb4c7a1-4bc6-4d0e-9c8b-cff972766e1e.png)
+
 The highlight of my week was sleeping in a bed. Jeeesus Christ. 
