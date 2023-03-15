@@ -37,3 +37,6 @@ In the meantime I'm just gonna sit here and brew something. We got, let's see...
 ### 1st of Granite, Year 102. Entry of ???
 T̷̹͓̀̅ĥ̸̻̩̯̲e̷͚̬͊͂͝ ̷͕̑͝d̵̛͓͚̜͐ȅ̴͔͒p̵̺̭͈̜̊ţ̴̀̽͌̋ḫ̷͙͐͆̀͆s̴̝̟̯͂͊̈́.̴̣͕͊̌́.̵̺̝͉̒̏̄.̵̧͚͊̄̕͝ ̴̮͇̎̓͘a̴͈̳̪͍̔̒ŕ̸̻̙͔́ĕ̶̯͂̕ ̵̛͙̤̙̯͂̽͒c̴̦̆ä̴̬̙͖́l̴̖͌͗l̷̗͊̈́i̷̹̮̻͋̓n̵̡͗g̵̺̳͍͍̃̓̾̐.̶̮̠̲̈́.̶̫̓̑͐̈́.̸̼͂
 
+### 6th of Granite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+![image](https://user-images.githubusercontent.com/53273065/225194749-adb4c7a1-4bc6-4d0e-9c8b-cff972766e1e.png)
+The highlight of my week was sleeping in a bed. Jeeesus Christ. 
