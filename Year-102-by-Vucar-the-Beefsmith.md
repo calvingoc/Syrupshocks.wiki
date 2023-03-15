@@ -94,3 +94,27 @@ Working on bedrooms now. There are a LOT of them to go. It's been months but I t
 
 ![image](https://user-images.githubusercontent.com/53273065/225204665-b7b7306b-6564-41ba-9818-3ae6a869fdc5.png)
 
+Oh, by the way there seems to be a lot of fighting going on. Maybe the dwarves are getting restless.
+![image](https://user-images.githubusercontent.com/53273065/225204974-a00bad12-3366-4bf8-82aa-367eace30b6b.png)
+
+### 26th of Malachite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+GOOD NEWS! I'm officially "competent" at stonecutting! I guess months upon months of smoothing stone eventually pays off. I feel kinda bad for all the people that had to deal with my shitty stonecutting in the earlier rooms. 
+
+### 11th of Galena, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+I finally finished my smoothing job! I decided to celebrate by joining a bunch of dwarves in prayer in the makeshift dump we use as a temple. 
+
+![image](https://user-images.githubusercontent.com/53273065/225206609-4aeaa65f-c8df-4b02-8a7a-5e5689c1548f.png)
+
+There were a lot of people praying, and a sickly cat. Everyone was praying to different stuff. The planter was praying to Datan, Satan's dork brother. Olin and Nil were both praying to Ral Vaultgilds, who I think is actually just a dude. Ral Eribvesh was praying to Laltur the Armor of Nails! Which is literally just a piece of armor someone made. What an idiot.
+
+Me? I meditated on Earth! I'm not sure what that means but it felt profound.
+
+![image](https://user-images.githubusercontent.com/53273065/225207303-218e9ff0-6bc4-4626-8ef4-9ab1ef53487b.png)
+
+It felt good to do something that wasn't smoothing stone, but I have to wonder... now what?
+
+![image](https://user-images.githubusercontent.com/53273065/225207363-505cf849-abd6-4400-ab8e-7cd355bf3911.png)
+
+Oh yeah, our food still looks low. I'm sure it's fine. 
