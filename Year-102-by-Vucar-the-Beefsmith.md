@@ -75,3 +75,22 @@ The downside? I'm working with Oddom the Bone Carver. He's... ok. He's brilliant
 
 See what I mean?
 
+### 4th of Hematite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+![image](https://user-images.githubusercontent.com/53273065/225203135-cb71ada5-ea46-4016-8e97-acc4fbd91b78.png)
+
+I'm still smoothing stone, but it's been honest work. I have a loong way to go, but I took a break to socialize with one of the lithe dancers that have come to Shocksyrups to visit, Kas Skinnytrance. I haven't seen him for months, but I think his ass is even more sculpted than it was before. Apparently he came because he heard "The Nuts of Cobalt" was the place to entertain people. I have no clue where The Nuts of Cobalt is, maybe it's some kickass club somewhere I haven't seen? I must find these stony nuts. 
+
+### 1st of Malachite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+![image](https://user-images.githubusercontent.com/53273065/225204096-15ed1a04-8951-45e9-ac91-af54e08902e5.png)
+
+I think we're low on fish. I hope someone's paying attention to our food situation so we don't starve this winter. 
+Not my job though. I still got more stone to smooth!
+
+![image](https://user-images.githubusercontent.com/53273065/225204243-aca523bb-1102-46d9-9a18-9996e375fe0a.png)
+
+Working on bedrooms now. There are a LOT of them to go. It's been months but I think I'm more jacked now than I've been in years. So much pounding and mashing with my fists. My fingernails have been worn down to nothing, but look at these guns! 
+
+![image](https://user-images.githubusercontent.com/53273065/225204665-b7b7306b-6564-41ba-9818-3ae6a869fdc5.png)
+
