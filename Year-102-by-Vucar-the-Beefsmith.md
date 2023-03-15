@@ -51,6 +51,8 @@ Oh, there was some talk about a thief in the fortress. Not my circus, not my mon
 
 ### 1st of Slate, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
 
+![image](https://user-images.githubusercontent.com/53273065/225198772-c6b16ebf-46f7-4197-8468-7a13a03158d9.png)
+
 I was called to a meeting with 'Kazrul' Sazirnanir, the expedition leader. Or is he "Nil Bridgerhymed"? I don't understand dwarf names and I've been a dwarf for over 70 years! Anyways he asked me to report on my past month. So I told him. I cut some raw fish, and then immediately went to cut gems. Small miracle I didn't hurt myself with hands full of fish guts. Then I carried a bunch of crap upstairs. Can I be honest? I was 100% slacking, just lollygagging in the corridors. I think that was what Kazrul wanted to talk about. 
 
 "You gotta pull yer weight around here Vucar... I know times are tough but we need yer heart in things, eh?". 
@@ -61,5 +63,15 @@ I didn't appreciate that. I may have... lashed out. It was whatever.
 
 ![image](https://user-images.githubusercontent.com/53273065/225198668-e0cb4660-ed1e-4b41-921c-00128bcbf93a.png)
 
+### 2nd of Felsite, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
 
+![image](https://user-images.githubusercontent.com/53273065/225199955-8f80ccc0-de17-49aa-9a9b-7651507bbb04.png)
+
+Fuck. Kazrul assigned me to 'floor detail'. What is floor detail? I smooth stone. A LOT of stone. All day, all night. I guess my assdragging caught up with me. On the plus side I'm doing it with a crew of dwarves, so I've been able to actually talk to a few folk.
+
+The downside? I'm working with Oddom the Bone Carver. He's... ok. He's brilliant in his own way, but also super weird. He's an amazing carver, but... a little TOO interested in mussels. 
+
+![image](https://user-images.githubusercontent.com/53273065/225200891-c0b376bf-9ec2-45bc-98ca-ce0a59c8a286.png)
+
+See what I mean?
 
