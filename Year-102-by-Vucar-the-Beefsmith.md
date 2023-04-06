@@ -147,3 +147,28 @@ Oh, I almost forgot. You know that room with a bunch of dwarves and strange folk
 ![image](https://user-images.githubusercontent.com/53273065/230268421-cc544eec-c2c8-44e9-b76b-99635ed40988.png)
 
 My curiosity was already peaked; now they had my full attention. 
+
+### 5th of Timber, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+It's fall. What have I done this past month? Let's see. Move shells upstairs. Move shells downstairs. Pray to wealth, observe the manpile to see if it's broken into a full fledged orgy or not (it hasn't - the nerds are still listening to stories and shit), go outside to try to tame a horse or goat or something, have a drink, go to sleep, pray to Datan, walk around moving shells, rinse & repeat. Not gonna lie it's been pretty aimless for us lately. I almost wish I was smoothing stone again. 
+
+We have over 60 dwarves right now, I have no clue if it's sustainable or not but folks seem happy so who am I to judge?
+
+### 26th of Timber, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+We have a population of 69.
+
+### 2nd of Moonstone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+It's winter! Hopefully we don't all freeze to death. But dude, RIGHT below the orgy floor there was a scuffle! A Giant Olm, whatever that is, somehow came in, and there are puddles of blood and vomit all over the place. Really gross, but maybe this will get all these loiterers off their butts and do something new.
+
+![image](https://user-images.githubusercontent.com/53273065/230270974-08873d54-665c-4137-abb5-56b7e2a38138.png)
+
+
+### 7th of Moonstone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+There's been a tragic event. A kidnapper came by and stole a dwarf! No, the tragedy is we now have a population of 68. 
+We also have a fight with a dwarf and a goblin thief upstairs - neither of them look particularly happy about it and there's blood everywhere. It's only been a week of winter and shit seems to be getting ripe. 
+
+![image](https://user-images.githubusercontent.com/53273065/230271514-b3a4aefd-d1f2-47ef-a21d-dd1c39d74b7a.png)
+
