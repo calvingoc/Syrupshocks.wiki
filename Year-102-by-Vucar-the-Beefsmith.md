@@ -172,3 +172,52 @@ We also have a fight with a dwarf and a goblin thief upstairs - neither of them 
 
 ![image](https://user-images.githubusercontent.com/53273065/230271514-b3a4aefd-d1f2-47ef-a21d-dd1c39d74b7a.png)
 
+### 8th of Moonstone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+So uh, a few dwarves have gone berzerk. Not a big deal.
+![image](https://user-images.githubusercontent.com/53273065/230271930-b2db8c7a-95d2-454b-954c-220caee74918.png)
+
+Ok maybe it's not great. There's a lot of blood, and I guess these goblin thieves have caused a bit of a ruckus. I guess people didn't like that whole 'steal a baby' thing that happened. 
+
+### 12th of Moonstone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+The fight's over, I think. The dwarf that went berzerk and started killing everyone was put down. I'm sure our problems are now over. 
+![image](https://user-images.githubusercontent.com/53273065/230272275-ca7d18a8-7bcc-4b6b-84a3-1031118c567a.png)
+
+### 24th of Moonstone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+Ok turns out things were actually ok. We're down to a population of 65, one kidnapped kid, some dead goblins, one berserk dwarf and one other poor sucker. Things are mostly fine, except for one glaring issue - nobody has cleared out these bodies! Seriously, I have to step over decomposing dwarves on my way to my usual Datan prayer spot, and not gonna lie it creeps me out a bit. 
+
+![image](https://user-images.githubusercontent.com/53273065/230273130-94c558bc-48bb-4a24-a6c2-89a4b1808108.png)
+
+Look! This is like the main stairs and everyone just clomps around them without a care in the world. It's been weeks! 
+
+![image](https://user-images.githubusercontent.com/53273065/230273373-755c1e0f-8b68-4b99-9dd2-cb9a66a98183.png)
+
+I decided to hang out at the fuck-orgy for a bit to listen to poetry and calm my nerves a bit. 
+
+### 3rd of Opal, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+![image](https://user-images.githubusercontent.com/53273065/230272734-7875569e-2948-43da-a2b2-b7e373a7380c.png)
+
+God. Dammit. My usual Datan praying spot is ruined! As predicted not cleaning up all these dead bodies is now causing us to deal with a ton of miasma. It's really gross and I puked a little bit. 
+
+Didn't stop me from meditating in my normal spot though. What can I say? I'm a creature of habit. 
+
+### 22nd of Opal, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+![image](https://user-images.githubusercontent.com/53273065/230274184-18737cea-4740-4e23-9cf5-62f6b4b8676b.png)
+
+Good news! I did an informal science experiment, and I've discovered it takes about a month for a body in a fortress to fully decompose to skeletal remains, and not stink so much. It also takes about that same amount of time to become completely dead inside and feel nothing at the sight of corpses. If I'm being honest, I've gotten used to them around. I'd probably be more alarmed if they suddenly disappeared at this point.
+
+It's raining outside, cold as hell, but do you think the orgy room has cleared out? Haha fat chance. 
+
+### 13th of Obsidian, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+People must be getting a bit stir-crazy with us getting close to to the end of the year, and now the bard-fuck-orgy room has a bigass stray bull in the middle of the room. I hope to god they're not taking their sick twisted fantasies out on a wild animal, and who even let that thing inside in the first place? I just hope it doesn't go on a rampage. 
+
+![image](https://user-images.githubusercontent.com/53273065/230275663-0f401a73-338a-43e9-a7f7-33807c24d494.png)
+
+Oh also I learned they call the room the 'Nuts of Cobalt". Their orgy room is literally Blue Balls.  
+
+![image](https://user-images.githubusercontent.com/53273065/230275745-33ef3af4-95b2-4632-b5a0-92dd58bcdb08.png)
+
+Get me out of this fruity fortress. 
