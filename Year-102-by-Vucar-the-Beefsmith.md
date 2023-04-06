@@ -118,3 +118,32 @@ It felt good to do something that wasn't smoothing stone, but I have to wonder..
 ![image](https://user-images.githubusercontent.com/53273065/225207363-505cf849-abd6-4400-ab8e-7cd355bf3911.png)
 
 Oh yeah, our food still looks low. I'm sure it's fine. 
+
+### 22nd of Galena, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+I'd been at stone smoothing detail for MONTHS. I needed a break from all the stone around me. So I putzed around outside for awhile, took in the fresh air, got rained on. I hate getting rained on, so why not spend 2 days roaming around throwing sticks in the water and trying to tame horses in a monsoon? The heart wants what the heart wants, what can I say? 
+
+Oh, I named this stray horse Sir Fuckington. Isn't he cute?
+
+![image](https://user-images.githubusercontent.com/53273065/230266173-3279b75d-d236-4d20-9d16-7032e2a39357.png)
+
+### 8th of Limestone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+So there I was farting around, throwing some shells in barrels, getting ridiculously drunk, fantasizing about well crafted seats, and walking by the main hall I did a double take. Jesus, there are a lot of dwarves and humans faffing about. 
+
+![image](https://user-images.githubusercontent.com/53273065/230266804-03ac6e7c-64f4-4572-b17e-2f9a447c02b2.png)
+
+...is that a goblin? There are humans, dwarves, and all sorts of folk just gathered around listening to poetry. The fuck? Don't these people have jobs? 
+I scroll through the notice board and realize a BUNCH of entertainers have joined the fortress the past few months. It seems whoever is in charge just keeps accepting petitions to join the commune, and they all seem to want to be entertainers. Don't get me wrong, Kas Skinnytrance is a sexy SOB, but it seems like everyone these days is stopping by to try and work on the arts. Maybe they appreciate all our mussel sculptures. 
+
+Anyways, I'll have to keep an eye on all these folks over the next few weeks and see what develops.  
+
+### 26th of Limestone, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
+
+Some traders came the other day, they said they'd buy figurines next year at a premium. Neat, hope they like figurines made out of mussel shell. Our leader in his infinite wisdom asked for puzzleboxes, a bunch of musical instruments, and badger tripe. Yum, can't wait for that pile of garbage to show up at our doorstep next year. 
+
+Oh, I almost forgot. You know that room with a bunch of dwarves and strange folk hanging about? They're still there, seemingly having a grand old time socializing. I noticed that a bunch of them have multiple lovers, and it suddenly hit me... are they fucking? Is this one big orgy room? 
+
+![image](https://user-images.githubusercontent.com/53273065/230268421-cc544eec-c2c8-44e9-b76b-99635ed40988.png)
+
+My curiosity was already peaked; now they had my full attention. 
