@@ -190,13 +190,13 @@ Ok turns out things were actually ok. We're down to a population of 65, one kidn
 
 Look! This is like the main stairs and everyone just clomps around them without a care in the world. It's been weeks! 
 
-![image](https://user-images.githubusercontent.com/53273065/230273373-755c1e0f-8b68-4b99-9dd2-cb9a66a98183.png)
+![image](https://user-images.githubusercontent.com/53273065/230272734-7875569e-2948-43da-a2b2-b7e373a7380c.png)
 
 I decided to hang out at the fuck-orgy for a bit to listen to poetry and calm my nerves a bit. 
 
 ### 3rd of Opal, Year 102. Entry of Vucar the Beefsmith, Master Blacksmith
 
-![image](https://user-images.githubusercontent.com/53273065/230272734-7875569e-2948-43da-a2b2-b7e373a7380c.png)
+![image](https://user-images.githubusercontent.com/53273065/230273373-755c1e0f-8b68-4b99-9dd2-cb9a66a98183.png)
 
 God. Dammit. My usual Datan praying spot is ruined! As predicted not cleaning up all these dead bodies is now causing us to deal with a ton of miasma. It's really gross and I puked a little bit. 
 
